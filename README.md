@@ -7,7 +7,7 @@ A 3-player electronic buzzer system built entirely from analog timer ICs and dig
 ![Platform](https://img.shields.io/badge/platform-Breadboard-4B0082)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**Authors:** Arjun Hirani ([@ArjunHirani](https://github.com/ArjunHirani)), Harshil Manasara — B.Tech ECE, Nirma University (2024–2028)
+**Authors:** Arjun Hirani ([@ArjunHirani](https://github.com/ArjunHirani)), Harshil Manasara ([@Harshil Manasara](https://github.com/HarshilManasara))— B.Tech ECE, Nirma University (2024–2028)
 
 ---
 
@@ -58,7 +58,6 @@ Full derivation and design reasoning: [`docs/design-notes.md`](docs/design-notes
 | Component | Qty | Value | Est. Cost (₹) | Role |
 |---|---|---|---|---|
 | NE555 Timer IC | 3 | — | ₹30 | Monostable — 10s LED pulse per player |
-| CD4001 (Quad NOR) | 1 | — | — | Wired as SR latch — holds the lock |
 | Resistor | 3 | 100 kΩ | ₹3 | Timing resistor, sets the 10s window with the 100µF cap |
 | Resistor | 6 | 10 kΩ | ₹3 | Pull-ups on 555 Trigger / latch inputs |
 | Resistor | 3 | 220 Ω | ₹2 | LED current limiting |
@@ -70,8 +69,6 @@ Full derivation and design reasoning: [`docs/design-notes.md`](docs/design-notes
 | 9V Battery + Clip | 1 | PP3/6F22 | ₹40 | Power supply |
 | Jumper Wires | 1 set | M-M 20cm | ₹30 | Breadboard connections |
 | **Total** | | | **≈ ₹169** | |
-
-> Note: this table uses the 100kΩ/100µF pairing that the timing math in `design-notes.md` actually derives (T ≈ 11s, rounds to "~10s"). An earlier draft of this table had a mismatched 820kΩ/10µF entry left over from a different design iteration — fixed here for consistency.
 
 ## Build
 
