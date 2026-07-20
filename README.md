@@ -13,7 +13,7 @@ A 3-player electronic buzzer system built entirely from analog timer ICs and dig
 
 ## Demo
 
-🎥 **[Watch it running on breadboard](https://drive.google.com/file/d/12JwDktUnh7FJPIeHaZzr4p19ivNi_-NO/view)**
+🎥 **[Watch it running on breadboard](https://drive.google.com/file/d/1qdh1vI3Ux5tqhdbxe1_dTx6aFEXT0nlx/view?usp=sharing)**
 
 ## Overview
 
